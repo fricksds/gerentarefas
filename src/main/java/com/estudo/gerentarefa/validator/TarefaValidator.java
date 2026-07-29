@@ -1,7 +1,6 @@
 package com.estudo.gerentarefa.validator;
 
-import com.estudo.gerentarefa.dto.TarefaDTO;
-import org.springframework.beans.factory.annotation.Autowired;
+import com.estudo.gerentarefa.dto.TarefaRequestDTO;
 import org.springframework.stereotype.Component;
 
 import java.time.LocalDateTime;
@@ -11,7 +10,7 @@ import java.util.List;
 @Component
 public class TarefaValidator {
 
-    public List<String> validaTerra(TarefaDTO dto) {
+    public List<String> validaTerra(TarefaRequestDTO dto) {
     List<String> mensagemError = new ArrayList<>();
 
     if(dto.getTitulo() == null){

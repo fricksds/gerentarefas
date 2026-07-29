@@ -13,7 +13,6 @@ import java.time.LocalDateTime;
 @Data
 @Entity
 @Table(name = "TAREFAS")
-
 public class TarefaEntity {
 
     @Id
